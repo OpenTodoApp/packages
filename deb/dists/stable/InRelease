@@ -1,0 +1,32 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: OpenTodo
+Label: OpenTodo
+Suite: stable
+Codename: stable
+Architectures: amd64 arm64
+Components: main
+Description: The OpenTodo command-line client
+Date: Tue, 15 Dec 2026 16:13:29 UTC
+SHA256:
+ 898f3e705a518b2dd3db851f787468c4f48470cecaec082faeceb15a6deb6fcd 541 main/binary-amd64/Packages
+ f6b7894fa524b6facc4ec6c9122dfa600fe04372d2bdcd8c01273d655b24a4f7 541 main/binary-arm64/Packages
+ 69f574aa33dec450096f459fee330a86678e433ee97c16756b82d3212b61635c 382 main/binary-amd64/Packages.gz
+ fd9e2bdceaec244b6572c72b3339ce06aa04ef6015e981b645341e62dbb4299f 381 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEfeNu4tgpxmFDkOufLj0PrTNyTocFAmshZyoACgkQLj0PrTNy
+Toe++g/+IdSACOP+wFLCGN9Yc9ADsjvWkGThuADnh1qVfanG7K6KACcxgK7+9mQC
+vmJkW2Iay+HhBKy7ciLtnb7w8uzEV7KzyusZVouK7EnEzL0pK3c2kk0DZdAoq8A2
+ob5GPkWlK4A4uwTkw1SZ6TL805jL94leWV/SppMF+SMliX+//hntB4BBk1qLRVOt
+6MtO+rTxT1Odp4dM21l/IFiJ62jI8auJAWxOK2Unt5mimMaTL8NfwYzTIUq36hjH
+6mDmgL177vhH4G6HT99Qo0fN5U7MUOJNu8/U/I9e7G8jGPu8xsoKs1oEv1VXCnW9
+Za7RqchfZPqxC/d7p6qNGGgvi191Z4abOL5awRCyGD+JYDfBVzP+l1MLL8VZqP0K
+57PP6F2mwYDiglpLTkMcBwuecjTPjWYo4tB8gmiKo1vLYuXWonBgopc770a244bh
+8LUO/8If087HLjtS7W/Zy6hX8Y6vRuKJZKV6PwibTQbvBsjUm8qZQv0A9FX8Cg2+
+n/Az5Uobkl6xhUmrvxFOBhR9FrxBqMrUQGzQD2Op4AHk3RneBTpD5hTDPubeB7Cj
+fHrzP7cTmP3Bu9xqc1fTGNGFwjLhDw+bjOOEYjerQjOyPFNODt4Pq/RJNAX/BLi4
+02LDmIqV+tKGItsdUuwtPIgUqnFsJmR/tcLPH7xUq/6lNeZ9Z7A=
+=zR/P
+-----END PGP SIGNATURE-----

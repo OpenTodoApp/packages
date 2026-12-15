@@ -1,0 +1,13 @@
+Origin: OpenTodo
+Label: OpenTodo
+Suite: stable
+Codename: stable
+Architectures: amd64 arm64
+Components: main
+Description: The OpenTodo command-line client
+Date: Tue, 15 Dec 2026 16:13:29 UTC
+SHA256:
+ 898f3e705a518b2dd3db851f787468c4f48470cecaec082faeceb15a6deb6fcd 541 main/binary-amd64/Packages
+ f6b7894fa524b6facc4ec6c9122dfa600fe04372d2bdcd8c01273d655b24a4f7 541 main/binary-arm64/Packages
+ 69f574aa33dec450096f459fee330a86678e433ee97c16756b82d3212b61635c 382 main/binary-amd64/Packages.gz
+ fd9e2bdceaec244b6572c72b3339ce06aa04ef6015e981b645341e62dbb4299f 381 main/binary-arm64/Packages.gz
