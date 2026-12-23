@@ -43,3 +43,18 @@ Filename: pool/main/o/opentodo-cli/opentodo-cli_1.25.1-1_arm64.deb
 Size: 5607306
 SHA256: 284dbc4d230a7a15fb06f2a08268a535b494042a9490adcd552b429c9120879a
 
+Package: opentodo-cli
+Version: 1.26.0-1
+Section: utils
+Priority: optional
+Architecture: arm64
+Maintainer: OpenTodo <info@open-todo.app>
+Installed-Size: 13251
+Homepage: https://open-todo.app
+Description: ot, the command-line client of OpenTodo.
+ Add, list and complete tasks on your own OpenTodo server from a terminal, with JSON
+ output and stable exit codes for scripts and AI agents.
+Filename: pool/main/o/opentodo-cli/opentodo-cli_1.26.0-1_arm64.deb
+Size: 5607938
+SHA256: cd2b3fc96032faca7321799fbe75b5b611302a93c2eb0c3f57c8649d0e4f5721
+
