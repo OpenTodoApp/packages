@@ -4,10 +4,11 @@ Suite: stable
 Codename: stable
 Architectures: amd64 arm64
 Components: main
-Description: The OpenTodo command-line client
-Date: Sun, 27 Dec 2026 14:43:50 UTC
+Acquire-By-Hash: yes
+Description: OpenTodo packages
+Date: Mon, 28 Dec 2026 15:41:43 UTC
 SHA256:
- 7bb2adfa5d9d14501123865cb2bc37b9fa47353d54a6f9ba3234a0095e2855ce 2705 main/binary-amd64/Packages
- d4e9eb42e31d9860213f98361288c6511ab777df8e514cfac33b8449f3aba4a6 2705 main/binary-arm64/Packages
- 19ab8037f0a3ba00a7b1579e7460c60e74897202765be55b6f8bcd57e464a508 641 main/binary-amd64/Packages.gz
- 6df52f7e52ff145182af7e48b81385fb5fbd375a3ad6ec81012a5277979da004 632 main/binary-arm64/Packages.gz
+ 01f48bc89472212741519315211f2167a415b7535374e1ade75f6a0ffcd6e20e 2705 main/binary-amd64/Packages
+ c003b5edd62a0b906e7a13e1ca2d056358ba914271368b7e3556a74c89d29236 2705 main/binary-arm64/Packages
+ cdbb7424a36b1eb561897f7a31123528d811ca75ae1b43c7b4ca53362253065e 647 main/binary-amd64/Packages.gz
+ 6871602691860d40eec41b23436b4ec72ee045fe9cf894a820b48cbc3825925a 641 main/binary-arm64/Packages.gz
