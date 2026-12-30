@@ -6,9 +6,9 @@ Architectures: amd64 arm64
 Components: main
 Acquire-By-Hash: yes
 Description: OpenTodo packages
-Date: Tue, 29 Dec 2026 15:57:03 UTC
+Date: Wed, 30 Dec 2026 12:09:49 UTC
 SHA256:
- 9deab6af05e6230e87be79a165c153ba1914e45eed0956ef398f74a6f2dd7ce2 2705 main/binary-amd64/Packages
- 2b9c447730c6899dfc0a500f7415dc51d8511744990052360f5a39b9ab116a89 2705 main/binary-arm64/Packages
- 3d84e961f97fa14ffc737ebc88b62a7ac95b6663cd1522a0f14b8755cb7cf92c 646 main/binary-amd64/Packages.gz
- ccaac8d5e29effe3cf80717a9ec58d8cb3d153f7b163e14a32be8f008236c42c 639 main/binary-arm64/Packages.gz
+ 1f6715b9e51084d27c6fbd452c11ce50904684a0759ef87a26d7e997e1cee01c 2705 main/binary-amd64/Packages
+ 380d9230bd0f13275c8996bb96ea220a385c6f28832107f6957c5540de08c8b9 2705 main/binary-arm64/Packages
+ a0ee62b3c827877ca976769f6ff7b3b05df36bed6d85aaf17a1a5fae5c8a5504 647 main/binary-amd64/Packages.gz
+ b04a3f750c1997e2089300d65d114f765e4df98b5475a4cf4c7806094da24ae8 644 main/binary-arm64/Packages.gz
